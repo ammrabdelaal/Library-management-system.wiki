@@ -42,6 +42,7 @@ Scenario: Deleting a book
   Then the book should not exist in the system
 
 ✅ 2. Feature Files
+
 features/addbook.feature
 
 features/updatebook.feature
@@ -50,6 +51,7 @@ features/deletebook.feature
 
 
 ✅ 3. Test Results
+
 3 features passed, 0 failed
 3 scenarios passed, 0 failed
 9 steps passed, 0 failed
