@@ -1,6 +1,6 @@
-Library Management system : 
+# Library Management system : 
 
-# ✅ 1. User Stories
+## ✅ 1. User Stories
 User Story 1: Add a Book
 
 As a user
@@ -41,7 +41,7 @@ Scenario: Deleting a book
   When I delete the book
   Then the book should not exist in the system
 
-✅ 2. Feature Files
+## ✅ 2. Feature Files
 
 features/addbook.feature
 
@@ -50,7 +50,7 @@ features/updatebook.feature
 features/deletebook.feature
 
 
-✅ 3. Test Results
+## ✅ 3. Test Results
 
 3 features passed, 0 failed
 3 scenarios passed, 0 failed
@@ -59,7 +59,7 @@ features/deletebook.feature
 ![BDD Test screenshot](https://github.com/user-attachments/assets/07d23de3-0b2d-47ba-b28c-4c7af6a3fb56)
 
 
-✅ 4. Summary
+## ✅ 4. Summary
 This Django project demonstrates a simple library management system using BDD methodology.
 All core features (Add, Update, Delete) are tested using Gherkin scenarios in Behave with step definitions in Python.
 The tests pass successfully, validating the correct behavior of the system.
